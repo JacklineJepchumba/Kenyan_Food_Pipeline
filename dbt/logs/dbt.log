@@ -1,0 +1,78 @@
+[0m13:16:38.411367 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76f39c968440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76f39e994a50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76f39b4a7890>]}
+
+
+============================== 13:16:38.425939 | 52cb0a54-f2f8-4bf9-aacc-4ce3ae396fd6 ==============================
+[0m13:16:38.425939 [info ] [MainThread]: Running with dbt=1.12.0
+[0m13:16:38.427271 [debug] [MainThread]: running dbt with arguments {'indirect_selection': 'eager', 'debug': 'False', 'cache_selected_only': 'False', 'printer_width': '80', 'log_path': 'logs', 'log_cache_events': 'False', 'log_format': 'default', 'version_check': 'True', 'use_experimental_parser': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'static_parser': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'quiet': 'False', 'empty': 'None', 'hints_enabled': 'True', 'fail_fast': 'False', 'partial_parse': 'True', 'profiles_dir': '/home/userjackline/.dbt', 'introspect': 'True', 'no_print': 'None', 'use_colors': 'True', 'invocation_command': 'dbt init kenyan_food_dbt'}
+[0m13:16:38.514789 [info ] [MainThread]: Creating dbt configuration folder at /home/userjackline/.dbt
+[0m13:16:38.525571 [debug] [MainThread]: Starter project path: /home/userjackline/Kenyan-Food-Pipeline/venv/lib/python3.14/site-packages/dbt/include/starter_project
+[0m13:16:38.567146 [info ] [MainThread]: Setting up your profile.
+[0m13:17:52.869218 [info ] [MainThread]: Profile kenyan_food_dbt written to /home/userjackline/.dbt/profiles.yml using target's profile_template.yml and your supplied values.
+[0m13:17:52.879891 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m13:17:52.881134 [info ] [MainThread]: dbt version: 1.12.0
+[0m13:17:52.881913 [info ] [MainThread]: python version: 3.14.4
+[0m13:17:52.882644 [info ] [MainThread]: python path: /home/userjackline/Kenyan-Food-Pipeline/venv/bin/python3
+[0m13:17:52.883468 [info ] [MainThread]: os info: Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43
+[0m13:17:52.937001 [info ] [MainThread]: Using profiles dir at /home/userjackline/.dbt
+[0m13:17:52.938058 [info ] [MainThread]: Using profiles.yml file at /home/userjackline/.dbt/profiles.yml
+[0m13:17:52.938833 [info ] [MainThread]: Using dbt_project.yml file at /home/userjackline/Kenyan-Food-Pipeline/dbt/kenyan_food_dbt/dbt_project.yml
+[0m13:17:52.940529 [info ] [MainThread]: adapter type: postgres
+[0m13:17:52.941310 [info ] [MainThread]: adapter version: 1.11.0
+[0m13:17:53.114946 [info ] [MainThread]: Configuration:
+[0m13:17:53.115760 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m13:17:53.116779 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m13:17:53.117762 [info ] [MainThread]: Required dependencies:
+[0m13:17:53.118792 [debug] [MainThread]: Executing "git --help"
+[0m13:17:53.162816 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m13:17:53.163798 [debug] [MainThread]: STDERR: "b''"
+[0m13:17:53.164412 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m13:17:53.165122 [info ] [MainThread]: Connection:
+[0m13:17:53.165817 [info ] [MainThread]:   host: localhost
+[0m13:17:53.166596 [info ] [MainThread]:   port: 5432
+[0m13:17:53.167407 [info ] [MainThread]:   user: pipeline_user
+[0m13:17:53.168185 [info ] [MainThread]:   database: kenyan_food_pipeline
+[0m13:17:53.168964 [info ] [MainThread]:   schema: public
+[0m13:17:53.169893 [info ] [MainThread]:   connect_timeout: 10
+[0m13:17:53.170770 [info ] [MainThread]:   role: None
+[0m13:17:53.172246 [info ] [MainThread]:   search_path: None
+[0m13:17:53.173174 [info ] [MainThread]:   keepalives_idle: 0
+[0m13:17:53.173983 [info ] [MainThread]:   sslmode: None
+[0m13:17:53.174740 [info ] [MainThread]:   sslcert: None
+[0m13:17:53.175785 [info ] [MainThread]:   sslkey: None
+[0m13:17:53.176636 [info ] [MainThread]:   sslrootcert: None
+[0m13:17:53.177412 [info ] [MainThread]:   application_name: dbt
+[0m13:17:53.178168 [info ] [MainThread]:   autocommit: False
+[0m13:17:53.178761 [info ] [MainThread]:   retries: 1
+[0m13:17:53.179873 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m13:17:53.294563 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m13:17:53.365037 [debug] [MainThread]: Using postgres connection "debug"
+[0m13:17:53.365684 [debug] [MainThread]: On debug: select 1 as id
+[0m13:17:53.366188 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:17:53.399826 [debug] [MainThread]: SQL status: SELECT 1 in 0.034 seconds
+[0m13:17:53.401208 [debug] [MainThread]: On debug: Close
+[0m13:17:53.401950 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m13:17:53.402683 [info ] [MainThread]: [32mAll checks passed![0m
+[0m13:17:53.403709 [info ] [MainThread]: Your new dbt project "kenyan_food_dbt" was created!
+Initialized new project in /home/userjackline/Kenyan-Food-Pipeline/dbt/kenyan_food_dbt/kenyan_food_dbt
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m13:17:53.410307 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 75.20176, "process_in_blocks": "5288", "process_kernel_time": 0.230167, "process_mem_max_rss": "137816", "process_out_blocks": "88", "process_user_time": 2.388975}
+[0m13:17:53.411441 [debug] [MainThread]: Command `dbt init` succeeded at 13:17:53.411028 after 75.20 seconds
+[0m13:17:53.412002 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m13:17:53.412894 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76f39b6f1ba0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76f39a527770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76f39b3aff00>]}
+[0m13:17:53.413400 [debug] [MainThread]: Flushing usage events
+[0m13:17:54.670259 [debug] [MainThread]: An error was encountered while trying to flush usage events
