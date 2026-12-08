@@ -1,6 +1,23 @@
+# Python
 venv/
-.env
 __pycache__/
 *.pyc
+
+# Secrets and local configuration
+.env
+
+# Airflow: generated per machine (config holds secret keys, DB holds run state)
+airflow/airflow.cfg
+airflow/airflow.db*
+airflow/logs/
+airflow/simple_auth_manager_passwords.json.generated
+
+# dbt
+dbt/logs/
+logs/
+
+# Metabase: binaries, trace files and the bundled sample database
 dashboards/metabase.jar
 dashboards/*.jar
+dashboards/*.trace.db
+dashboards/plugins/
