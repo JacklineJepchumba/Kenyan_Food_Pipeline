@@ -11,7 +11,7 @@
 ![Metabase](https://img.shields.io/badge/Metabase-509EE3?logo=metabase&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 
-Created by **Jackline Jepchumba** · Data Engineering Capstone
+
 
 </div>
 
@@ -261,7 +261,7 @@ Data: [World Food Programme: Kenya Food Prices](https://data.humdata.org/dataset
 
 ### Created by Jackline Jepchumba
 
-BSc. Computer Science · The Catholic University of Eastern Africa<br/>
+
 Data Engineering Capstone
 
 [![GitHub](https://img.shields.io/badge/GitHub-JacklineJepchumba-181717?logo=github)](https://github.com/JacklineJepchumba)
